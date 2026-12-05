@@ -15,13 +15,13 @@
 - **0-2:** No instrumentation, or numbers chosen to impress investors rather than drive decisions
 
 ## Quick Diagnostic (8 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can you name your OMTM right now? | Focus is diffused across a dashboard | Pick one metric from current model × stage |
-| Would this metric change what you do next? | You're reporting, not deciding | Drop it, or define the decision it gates |
-| Is it a ratio or rate, not a total? | Vanity risk — totals only go up | Rewrite as a conversion, retention, or per-user rate |
-| Do you know your business model archetype? | Wrong metric tree installed | Name one of the six models; adopt its metrics |
-| Do you know your stage (Empathy → Scale)? | Probably optimizing a later stage too early | Find the first unpassed gate; that's your stage |
-| Is there a target with a date and a miss plan? | Goalposts will move after results | Draw the line in the sand in writing |
-| Is the data cohorted and segmented? | Averages are hiding the truth | Build cohort tables; split by channel and segment |
-| Is a counter-metric guarding the OMTM? | The OMTM will be gamed | Pair it, e.g. signup growth × 30-day retention |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تستطيع تسمية مقياسك الأهم (OMTM) الآن؟ | Can you name your OMTM right now? | Focus is diffused across a dashboard | Pick one metric from current model × stage |
+| 2 | هل سيغير هذا المقياس ما تفعله بعد ذلك؟ | Would this metric change what you do next? | You're reporting, not deciding | Drop it, or define the decision it gates |
+| 3 | هل هو نسبة أو معدل، لا مجموع؟ | Is it a ratio or rate, not a total? | Vanity risk — totals only go up | Rewrite as a conversion, retention, or per-user rate |
+| 4 | هل تعرف نمط نموذج عملك؟ | Do you know your business model archetype? | Wrong metric tree installed | Name one of the six models; adopt its metrics |
+| 5 | هل تعرف مرحلتك (من التعاطف إلى التوسع)؟ | Do you know your stage (Empathy → Scale)? | Probably optimizing a later stage too early | Find the first unpassed gate; that's your stage |
+| 6 | هل يوجد هدف بتاريخ وخطة عند عدم تحقيقه؟ | Is there a target with a date and a miss plan? | Goalposts will move after results | Draw the line in the sand in writing |
+| 7 | هل البيانات مقسمة إلى أفواج وشرائح؟ | Is the data cohorted and segmented? | Averages are hiding the truth | Build cohort tables; split by channel and segment |
+| 8 | هل يحرس مقياس مضاد المقياس الأهم؟ | Is a counter-metric guarding the OMTM? | The OMTM will be gamed | Pair it, e.g. signup growth × 30-day retention |

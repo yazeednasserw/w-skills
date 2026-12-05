@@ -11,10 +11,10 @@
 ## Quick Diagnostic (5 بنود)
 Audit any B2B sales process:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Are prospecting and closing separated? | SDRs doing both = bottleneck | Create dedicated SDR role |
-| Is there a defined outbound process? | Ad-hoc prospecting | Implement Cold Calling 2.0 |
-| Can you predict pipeline 3 months out? | Revenue is unpredictable | Build pipeline math model |
-| Do you know your lead type mix? | Over-reliance on one source | Balance seeds, nets, spears |
-| Is SDR→AE handoff standardized? | Leads lost in transition | Create handoff checklist |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل التنقيب عن العملاء منفصل عن إغلاق الصفقات؟ | Are prospecting and closing separated? | SDRs doing both = bottleneck | Create dedicated SDR role |
+| 2 | هل توجد عملية محددة للتواصل الصادر؟ | Is there a defined outbound process? | Ad-hoc prospecting | Implement Cold Calling 2.0 |
+| 3 | هل تستطيع توقع خط المبيعات لثلاثة أشهر قادمة؟ | Can you predict pipeline 3 months out? | Revenue is unpredictable | Build pipeline math model |
+| 4 | هل تعرف مزيج أنواع العملاء المحتملين لديك؟ | Do you know your lead type mix? | Over-reliance on one source | Balance seeds, nets, spears |
+| 5 | هل تسليم العميل من مطوّر المبيعات إلى مسؤول الحساب موحّد؟ | Is SDR→AE handoff standardized? | Leads lost in transition | Create handoff checklist |

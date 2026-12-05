@@ -17,13 +17,13 @@
 | 9-10 | Exceptional: every component reinforces the others; customers immediately get what it is, why it's different, and why they should care |
 
 ## Quick Diagnostic (6 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can every team member describe the product the same way? | Positioning isn't aligned | Run a team positioning exercise |
-| Do prospects understand what you do in under 30 seconds? | Category is wrong or unclear | Re-evaluate your market category choice |
-| Can you name 3 things you do that no competitor does? | Weak unique attributes | Deep-dive attribute discovery with customer input |
-| Do you know what customers would use if you didn't exist? | Unknown competitive alternatives | Run the Step 1 happy-customer interviews on alternatives |
-| Can you articulate why best-fit customers choose you? | Value themes are unclear | Run the "So what?" mapping exercise |
-| Is your best-fit definition specific enough to target proactively? | Target is too broad | Analyze best customers for common actionable characteristics |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل يصف كل عضو في الفريق المنتج بالطريقة نفسها؟ | Can every team member describe the product the same way? | Positioning isn't aligned | Run a team positioning exercise |
+| 2 | هل يفهم العملاء المحتملون ما تفعله في أقل من 30 ثانية؟ | Do prospects understand what you do in under 30 seconds? | Category is wrong or unclear | Re-evaluate your market category choice |
+| 3 | هل تستطيع تسمية 3 أشياء تفعلها ولا يفعلها أي منافس؟ | Can you name 3 things you do that no competitor does? | Weak unique attributes | Deep-dive attribute discovery with customer input |
+| 4 | هل تعرف ماذا سيستخدم العملاء لو لم تكن موجودًا؟ | Do you know what customers would use if you didn't exist? | Unknown competitive alternatives | Run the Step 1 happy-customer interviews on alternatives |
+| 5 | هل تستطيع شرح لماذا يختارك العملاء الأنسب؟ | Can you articulate why best-fit customers choose you? | Value themes are unclear | Run the "So what?" mapping exercise |
+| 6 | هل تعريفك للعميل الأنسب محدد بما يكفي لاستهدافه بمبادرة منك؟ | Is your best-fit definition specific enough to target proactively? | Target is too broad | Analyze best customers for common actionable characteristics |
 
 See [references/case-studies.md](references/case-studies.md) when you want a worked precedent to model a real engagement on -- it walks through repositioning wins, niche discovery, and category creation end to end.

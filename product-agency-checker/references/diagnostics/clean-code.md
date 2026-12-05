@@ -15,15 +15,15 @@
 - **1-2:** Nearly unreadable — magic numbers, cryptic abbreviations, no structure, no tests
 
 ## Quick Diagnostic (10 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can you understand each function without reading its body? | Names don't reveal intent | Rename to describe what it does |
-| Are all functions under 20 lines? | Functions do too many things | Extract sub-operations into named helpers |
-| Zero commented-out code blocks? | Dead code creating confusion | Delete — version control has history |
-| Is error handling separate from business logic? | Try-catch clutters the main flow | Extract handlers; exceptions over return codes |
-| Does every class have a single responsibility? | Classes accumulate unrelated duties | Split into focused, well-named classes |
-| Is there a test for every public method? | No safety net for changes | Add tests before changing further |
-| Are test names descriptive of behavior? | Failures are hard to interpret | Rename to `shouldDoXWhenY` |
-| Is duplication below 3 occurrences? | Copy-paste spreading bugs | Extract shared logic (§6) |
-| Are magic numbers named constants? | Intent hidden behind raw values | Name the constant (§6) |
-| Do all tests run in under 10 seconds? | Slow tests don't get run | Mock external deps; split integration tests |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تُفهم كل دالة دون قراءة جسمها؟ | Can you understand each function without reading its body? | Names don't reveal intent | Rename to describe what it does |
+| 2 | هل كل الدوال أقل من 20 سطرًا؟ | Are all functions under 20 lines? | Functions do too many things | Extract sub-operations into named helpers |
+| 3 | هل الكود خالٍ من الكتل المعطّلة بالتعليق؟ | Zero commented-out code blocks? | Dead code creating confusion | Delete — version control has history |
+| 4 | هل معالجة الأخطاء منفصلة عن منطق العمل؟ | Is error handling separate from business logic? | Try-catch clutters the main flow | Extract handlers; exceptions over return codes |
+| 5 | هل لكل صنف مسؤولية واحدة؟ | Does every class have a single responsibility? | Classes accumulate unrelated duties | Split into focused, well-named classes |
+| 6 | هل لكل دالة عامة اختبار؟ | Is there a test for every public method? | No safety net for changes | Add tests before changing further |
+| 7 | هل أسماء الاختبارات تصف السلوك؟ | Are test names descriptive of behavior? | Failures are hard to interpret | Rename to `shouldDoXWhenY` |
+| 8 | هل التكرار أقل من 3 مرات؟ | Is duplication below 3 occurrences? | Copy-paste spreading bugs | Extract shared logic (§6) |
+| 9 | هل الأرقام السحرية ثوابت مسماة؟ | Are magic numbers named constants? | Intent hidden behind raw values | Name the constant (§6) |
+| 10 | هل تعمل كل الاختبارات في أقل من 10 ثوانٍ؟ | Do all tests run in under 10 seconds? | Slow tests don't get run | Mock external deps; split integration tests |

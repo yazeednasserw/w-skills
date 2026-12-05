@@ -14,13 +14,13 @@
 Always state the current score, name the smells driving it down, and list the specific refactorings needed to reach 10/10.
 
 ## Quick Diagnostic (8 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Do tests pass before you start? | No safety net | Write or fix tests first — never refactor red |
-| Can you name the smell you're fixing? | Refactoring by instinct, not catalog | Identify the smell, apply its prescribed refactoring |
-| Is each method under ~10 lines? | Long Methods likely | Extract Method into named steps |
-| Does each class have one reason to change? | Divergent Change or Large Class | Extract Class to separate responsibilities |
-| Are there duplicated code blocks? | The most expensive smell | Extract shared logic into common method/base class |
-| Do conditionals use polymorphism where apt? | Switch Statements remain | Replace Conditional with Polymorphism |
-| Are you committing after each step? | Risk losing work, mixing changes | Commit after every green-to-green transformation |
-| Is the code easier to read after your change? | Refactoring added complexity | Revert and try a different approach |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تنجح الاختبارات قبل أن تبدأ؟ | Do tests pass before you start? | No safety net | Write or fix tests first — never refactor red |
+| 2 | هل تستطيع تسمية الرائحة التي تصلحها؟ | Can you name the smell you're fixing? | Refactoring by instinct, not catalog | Identify the smell, apply its prescribed refactoring |
+| 3 | هل كل دالة في حدود 10 أسطر تقريبًا؟ | Is each method under ~10 lines? | Long Methods likely | Extract Method into named steps |
+| 4 | هل لكل صنف سبب واحد للتغيير؟ | Does each class have one reason to change? | Divergent Change or Large Class | Extract Class to separate responsibilities |
+| 5 | هل توجد كتل كود مكررة؟ | Are there duplicated code blocks? | The most expensive smell | Extract shared logic into common method/base class |
+| 6 | هل تستخدم الشروط تعدد الأشكال حيث يناسب؟ | Do conditionals use polymorphism where apt? | Switch Statements remain | Replace Conditional with Polymorphism |
+| 7 | هل تحفظ (commit) بعد كل خطوة؟ | Are you committing after each step? | Risk losing work, mixing changes | Commit after every green-to-green transformation |
+| 8 | هل صار الكود أسهل قراءة بعد تغييرك؟ | Is the code easier to read after your change? | Refactoring added complexity | Revert and try a different approach |

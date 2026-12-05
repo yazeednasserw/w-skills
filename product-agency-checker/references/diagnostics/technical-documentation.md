@@ -9,15 +9,15 @@
 **Goal: 10/10.** Score = number of Quick Diagnostic rows passed (10 rows, 1 point each; the `[EN]` row auto-passes for non-English docs). Bands: **9-10** = ships as is; **7-8** = word- and voice-level edits only; **5-6** = restructure sections, then re-edit; **≤4** = rewrite from the doc-type skeleton. Blocking findings — wrong or unverifiable facts, a procedure that can't be completed, information that exists only in an image or in an image without alt text — are a separate gate: the doc is **not shippable** at any score until they're fixed. Report the score, the failed rows, and the exact edits that reach 10/10.
 
 ## Quick Diagnostic (10 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Does the first paragraph say who the doc is for and what they'll be able to do? | Readers can't tell if they're on the right page | Add audience, outcome, and non-scope statements |
-| Does the doc type match the reader's task (tutorial · how-to · concept · reference · README)? | Concept and steps interleave; nothing is findable | Split by type; link between pages |
-| Is every command, flag, parameter, and behavior verified against code or the user? | The doc teaches something false | Verify or mark `TODO(verify)`; not shippable until fixed |
-| Do headings read as a sentence-case table of contents (tasks imperative, concepts noun phrases)? | Scanning fails; "-ing" headings hide the action | Rewrite headings; add one where each new task starts |
-| Are all sequences numbered steps, one imperative action each, condition first? | Readers miss steps or act before checking | Convert paragraphs to steps; move conditions forward |
-| Is every code sample introduced by a colon sentence, with `ALL_CAPS` placeholders explained? | Readers paste literals or don't know what the sample does | Add intro sentences; fix and explain placeholders |
-| Is the text in second person, active voice, present tense, with no please/simply/just and no anthropomorphism? | Instructions read as narration | Rewrite sentence by sentence; cut filler |
-| Are links descriptive, cross-refs "see"-based, images alt-texted, tables headed? | Screen readers and reflow break the page | Fix each; move image-only information into text |
-| Is it timeless — no "currently/new/soon", no pre-announced features? | The doc rots the day it ships | Remove time words; describe only shipped behavior |
-| `[EN]` Does it follow the word list, serial comma, contractions, and American spelling — or the local guide? | Small inconsistencies erode trust | Apply the word list; run Vale if configured |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تقول الفقرة الأولى لمن الوثيقة وماذا سيستطيع القارئ أن يفعل؟ | Does the first paragraph say who the doc is for and what they'll be able to do? | Readers can't tell if they're on the right page | Add audience, outcome, and non-scope statements |
+| 2 | هل نوع الوثيقة يناسب مهمة القارئ (درس، أو دليل، أو شرح، أو مرجع، أو README)؟ | Does the doc type match the reader's task (tutorial · how-to · concept · reference · README)? | Concept and steps interleave; nothing is findable | Split by type; link between pages |
+| 3 | هل كل أمر وخيار ومعامل وسلوك مُتحقق منه مقابل الكود أو المستخدم؟ | Is every command, flag, parameter, and behavior verified against code or the user? | The doc teaches something false | Verify or mark `TODO(verify)`; not shippable until fixed |
+| 4 | هل تُقرأ العناوين كفهرس (المهام بصيغة الأمر، والمفاهيم بأسماء)؟ | Do headings read as a sentence-case table of contents (tasks imperative, concepts noun phrases)? | Scanning fails; "-ing" headings hide the action | Rewrite headings; add one where each new task starts |
+| 5 | هل كل التسلسلات خطوات مرقمة، بفعل واحد لكل خطوة، والشرط أولًا؟ | Are all sequences numbered steps, one imperative action each, condition first? | Readers miss steps or act before checking | Convert paragraphs to steps; move conditions forward |
+| 6 | هل يسبق كل مثال كود جملة تنتهي بنقطتين، مع شرح المتغيرات المكتوبة بالأحرف الكبيرة؟ | Is every code sample introduced by a colon sentence, with `ALL_CAPS` placeholders explained? | Readers paste literals or don't know what the sample does | Add intro sentences; fix and explain placeholders |
+| 7 | هل النص بالمخاطَب، والمبني للمعلوم، والزمن الحاضر، دون «من فضلك» أو «ببساطة» أو «فقط»، ودون أنسنة؟ | Is the text in second person, active voice, present tense, with no please/simply/just and no anthropomorphism? | Instructions read as narration | Rewrite sentence by sentence; cut filler |
+| 8 | هل الروابط وصفية، والإحالات بصيغة «انظر»، وللصور نص بديل، وللجداول عناوين؟ | Are links descriptive, cross-refs "see"-based, images alt-texted, tables headed? | Screen readers and reflow break the page | Fix each; move image-only information into text |
+| 9 | هل النص صالح دائمًا، بلا «حاليًا» أو «جديد» أو «قريبًا»، ولا إعلان مسبق عن ميزات؟ | Is it timeless — no "currently/new/soon", no pre-announced features? | The doc rots the day it ships | Remove time words; describe only shipped behavior |
+| 10 | `[EN]` هل يتبع قائمة المصطلحات، والفاصلة التسلسلية، والاختصارات، والتهجئة الأمريكية، أو الدليل المحلي؟ | `[EN]` Does it follow the word list, serial comma, contractions, and American spelling — or the local guide? | Small inconsistencies erode trust | Apply the word list; run Vale if configured |

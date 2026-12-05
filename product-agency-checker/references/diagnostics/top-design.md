@@ -69,17 +69,17 @@ Total = (Typography x 0.25) + (Composition x 0.25) + (Motion x 0.20) + (Color x 
 ## Quick Diagnostic (12 بنود)
 Score 1 point per row answered "yes", then map the count to the Scoring Rubric band: 11-12 -> 9-10, 8-10 -> 7-8, 5-7 -> 5-6, below 5 -> 0-4. State that score.
 
-| Question | If No | Fix (see) |
-|----------|-------|--------|
-| Does the hero typography make someone pause mid-scroll? | Display type not commanding | Pillar 1 -- scale, distinctive typeface, viewport-filling |
-| Would someone screenshot any section? | No signature moment | Process step 2 -- make one section extraordinary |
-| Does the design still read when you blur your eyes? | Hierarchy too flat | Bigger headlines, more white space, stronger accents |
-| Are all easing curves custom (no `ease`/`linear`)? | Motion feels default | Pillar 3 -- custom cubic-bezier |
-| Is there asymmetric tension in the composition? | Layout feels safe | Pillar 2 -- offset, bleed, vary density |
-| Do the colors feel invented for THIS project? | Generic palette | Pillar 4 -- monochromatic tension, signature, or contextual |
-| Is the page load choreographed? | Elements pop in at once | Pillar 3 -- staggered reveal sequence |
-| Does scroll feel custom and weighted? | Default browser scroll | Pillar 5 -- smooth-scroll library |
-| Are micro-details considered (selection, focus, cursor)? | Default browser behaviors remain | Pillar 7 -- branded selection, designed focus (cursors opt-in) |
-| Is CLS near zero and LCP under 2.5s? | Performance undermines quality | Pillar 6 -- subset fonts, WebP/AVIF, transform/opacity only |
-| Does every animation answer "why does this move?" | Decorative motion | Pillar 3 -- cut motion with no narrative or guidance |
-| Are focus states both beautiful AND accessible? | One sacrificed for the other | Pillar 7 -- on-brand indicators meeting WCAG visibility |
+| # | البند | Question | If No | Fix (see) |
+|---|---|----------|-------|--------|
+| 1 | هل تجعل طباعة الواجهة الرئيسية القارئ يتوقف أثناء التمرير؟ | Does the hero typography make someone pause mid-scroll? | Display type not commanding | Pillar 1 -- scale, distinctive typeface, viewport-filling |
+| 2 | هل سيلتقط أحد صورة شاشة لأي قسم؟ | Would someone screenshot any section? | No signature moment | Process step 2 -- make one section extraordinary |
+| 3 | هل يبقى التصميم مقروءًا حين تضيّق عينيك؟ | Does the design still read when you blur your eyes? | Hierarchy too flat | Bigger headlines, more white space, stronger accents |
+| 4 | هل كل منحنيات الحركة مخصصة (لا `ease` ولا `linear`)؟ | Are all easing curves custom (no `ease`/`linear`)? | Motion feels default | Pillar 3 -- custom cubic-bezier |
+| 5 | هل في التكوين توتر غير متماثل مقصود؟ | Is there asymmetric tension in the composition? | Layout feels safe | Pillar 2 -- offset, bleed, vary density |
+| 6 | هل تبدو الألوان مبتكرة لهذا المشروع تحديدًا؟ | Do the colors feel invented for THIS project? | Generic palette | Pillar 4 -- monochromatic tension, signature, or contextual |
+| 7 | هل تحميل الصفحة مُصمَّم كحركة متتابعة؟ | Is the page load choreographed? | Elements pop in at once | Pillar 3 -- staggered reveal sequence |
+| 8 | هل يبدو التمرير مخصصًا وله ثقل؟ | Does scroll feel custom and weighted? | Default browser scroll | Pillar 5 -- smooth-scroll library |
+| 9 | هل التفاصيل الدقيقة مدروسة (التحديد، والتركيز، والمؤشر)؟ | Are micro-details considered (selection, focus, cursor)? | Default browser behaviors remain | Pillar 7 -- branded selection, designed focus (cursors opt-in) |
+| 10 | هل CLS قريب من الصفر وLCP أقل من 2.5 ثانية؟ | Is CLS near zero and LCP under 2.5s? | Performance undermines quality | Pillar 6 -- subset fonts, WebP/AVIF, transform/opacity only |
+| 11 | هل تجيب كل حركة عن سؤال «لماذا يتحرك هذا؟» | Does every animation answer "why does this move?" | Decorative motion | Pillar 3 -- cut motion with no narrative or guidance |
+| 12 | هل حالات التركيز جميلة ومتاحة معًا؟ | Are focus states both beautiful AND accessible? | One sacrificed for the other | Pillar 7 -- on-brand indicators meeting WCAG visibility |

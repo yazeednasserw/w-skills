@@ -14,14 +14,14 @@
 Always state the current score out of 7, name the failing diagnostic rows, and give the specific fix for each.
 
 ## Quick Diagnostic (7 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Did the conversation focus on their life and past behavior, not your idea? | You ran a pitch, not a Mom Test conversation | Redo with zero mention of your solution |
-| Did you get concrete facts about what they've already done? | You collected opinions and hypotheticals | Ask about the last time the problem occurred and what they did |
-| Did they give a commitment (time, reputation, or money)? | Likely a zombie lead -- polite but not interested | Ask for a specific next step: trial, intro, or pre-order |
-| Did they do most of the talking? | You talked too much and learned too little | Practice silence; let awkward pauses work for you |
-| Did you learn something that could change what you're building? | You asked safe, confirming questions | Ask the scary questions you've been avoiding |
-| Did you update your beliefs based on the conversation? | You're collecting data but not learning | Review notes with the team; update problem/segment/solution beliefs |
-| Can you summarize the key facts (not opinions)? | Poor notes, or opinions confused with facts | Separate facts from interpretations immediately after |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل دار الحديث حول حياتهم وسلوكهم الماضي، لا حول فكرتك؟ | Did the conversation focus on their life and past behavior, not your idea? | You ran a pitch, not a Mom Test conversation | Redo with zero mention of your solution |
+| 2 | هل حصلت على حقائق ملموسة عما فعلوه فعلًا؟ | Did you get concrete facts about what they've already done? | You collected opinions and hypotheticals | Ask about the last time the problem occurred and what they did |
+| 3 | هل قدموا التزامًا (وقتًا، أو سمعة، أو مالًا)؟ | Did they give a commitment (time, reputation, or money)? | Likely a zombie lead -- polite but not interested | Ask for a specific next step: trial, intro, or pre-order |
+| 4 | هل كانوا هم من تحدث أغلب الوقت؟ | Did they do most of the talking? | You talked too much and learned too little | Practice silence; let awkward pauses work for you |
+| 5 | هل تعلمت شيئًا قد يغير ما تبنيه؟ | Did you learn something that could change what you're building? | You asked safe, confirming questions | Ask the scary questions you've been avoiding |
+| 6 | هل حدّثت قناعاتك بناءً على الحديث؟ | Did you update your beliefs based on the conversation? | You're collecting data but not learning | Review notes with the team; update problem/segment/solution beliefs |
+| 7 | هل تستطيع تلخيص الحقائق الرئيسية (لا الآراء)؟ | Can you summarize the key facts (not opinions)? | Poor notes, or opinions confused with facts | Separate facts from interpretations immediately after |
 
 See: [references/case-studies.md](references/case-studies.md) when you want to see the rules applied end-to-end -- realistic SaaS, consumer, B2B, and marketplace interviews scored against this diagnostic.

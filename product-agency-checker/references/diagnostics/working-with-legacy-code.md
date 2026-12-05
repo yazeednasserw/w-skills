@@ -15,13 +15,13 @@
 - **0-2:** Untested edits straight into tangled code, refactoring and behavior change mixed in one commit, rewrite proposed instead of tests
 
 ## Quick Diagnostic (8 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Do tests cover the code you're about to change? | You're editing and praying | Run the change algorithm; pin behavior before editing |
-| Can you construct the class in a test harness? | Dependencies block separation | Parameterize Constructor, Extract Interface, or Sprout Class |
-| Can a test sense the effect of your change? | Effects are invisible to assertions | Find a sensing point; Extract and Override Getter |
-| Is this commit behavior-only or structure-only? | Mixed | Split it; run the tests between the two |
-| Do you know everything this change can affect? | Unknown blast radius | Draw an effect sketch; test at the pinch points |
-| Do your assertions state observed behavior? | Testing wishes | Probe, read the failure, pin the actual value |
-| Is the seam you chose the cheapest one available? | Needless surgery | Prefer constructor parameters and import seams first |
-| Will the code be better covered after this change? | The next change costs as much as this one | Leave at least one pin test at the nearest test point |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تغطي الاختبارات الكود الذي ستغيّره؟ | Do tests cover the code you're about to change? | You're editing and praying | Run the change algorithm; pin behavior before editing |
+| 2 | هل تستطيع إنشاء الصنف داخل بيئة اختبار؟ | Can you construct the class in a test harness? | Dependencies block separation | Parameterize Constructor, Extract Interface, or Sprout Class |
+| 3 | هل يستطيع اختبار رصد أثر تغييرك؟ | Can a test sense the effect of your change? | Effects are invisible to assertions | Find a sensing point; Extract and Override Getter |
+| 4 | هل هذا الحفظ (commit) للسلوك فقط أو للبنية فقط؟ | Is this commit behavior-only or structure-only? | Mixed | Split it; run the tests between the two |
+| 5 | هل تعرف كل ما قد يتأثر بهذا التغيير؟ | Do you know everything this change can affect? | Unknown blast radius | Draw an effect sketch; test at the pinch points |
+| 6 | هل تصف تأكيداتك السلوك الملاحَظ؟ | Do your assertions state observed behavior? | Testing wishes | Probe, read the failure, pin the actual value |
+| 7 | هل نقطة الفصل التي اخترتها هي الأقل تكلفة؟ | Is the seam you chose the cheapest one available? | Needless surgery | Prefer constructor parameters and import seams first |
+| 8 | هل ستكون تغطية الكود أفضل بعد هذا التغيير؟ | Will the code be better covered after this change? | The next change costs as much as this one | Leave at least one pin test at the nearest test point |

@@ -14,11 +14,11 @@
 Report the raw count, the mapped score, and the specific driver(s) to raise next to reach 10/10.
 
 ## Quick Diagnostic (6 بنود)
-| Question | If No... | Action |
-|----------|----------|--------|
-| Does sharing this make people look good? | No social currency | Add remarkability, exclusivity, or achievements |
-| Is there an everyday cue that recalls it? | No trigger | Link to a frequent environment or routine |
-| Does it evoke high-arousal emotion? | Low activation | Reframe for awe, excitement, humor, or righteous anger |
-| Can others see people using it? | Invisible usage | Add observable signals or branded outputs |
-| Is it useful enough to forward? | Low practical value | Package as tips, lists, or tools people would send a friend |
-| Is the brand embedded in a retellable story? | No narrative vehicle | Create a Trojan Horse story that needs your brand |
+| # | البند | Question | If No... | Action |
+|---|---|----------|----------|--------|
+| 1 | هل تجعل مشاركته الناس يظهرون بصورة جيدة؟ | Does sharing this make people look good? | No social currency | Add remarkability, exclusivity, or achievements |
+| 2 | هل يوجد محفز يومي يذكّر به؟ | Is there an everyday cue that recalls it? | No trigger | Link to a frequent environment or routine |
+| 3 | هل يثير عاطفة عالية الاستثارة؟ | Does it evoke high-arousal emotion? | Low activation | Reframe for awe, excitement, humor, or righteous anger |
+| 4 | هل يرى الآخرون الناس وهم يستخدمونه؟ | Can others see people using it? | Invisible usage | Add observable signals or branded outputs |
+| 5 | هل هو مفيد بما يكفي ليُرسل للآخرين؟ | Is it useful enough to forward? | Low practical value | Package as tips, lists, or tools people would send a friend |
+| 6 | هل العلامة مدمجة في قصة تُعاد روايتها؟ | Is the brand embedded in a retellable story? | No narrative vehicle | Create a Trojan Horse story that needs your brand |

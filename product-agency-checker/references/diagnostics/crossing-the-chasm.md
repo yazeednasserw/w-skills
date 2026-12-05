@@ -17,12 +17,12 @@ Report the score, name the failing diagnostic rows, and give the fix for each.
 ## Quick Diagnostic (7 بنود)
 Audit any tech go-to-market, and re-run it as the completion gate before declaring the chasm crossed. Each "If No" is a chasm symptom; act on the failing rows first.
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Have we chosen a single, narrowly defined beachhead with an urgent, expensive problem? | You're in the chasm | Define one narrow target market; resist multiple beachheads |
-| Can we plausibly dominate this segment? | Wrong beachhead | Choose a narrower or different segment |
-| Do we have 10+ reference customers from that exact segment? | Pragmatists won't buy | Build lighthouse customers and case studies |
-| Is the whole product complete -- partnerships in place to fill the gaps? | Product won't meet pragmatist needs | Identify generic-to-augmented gaps, partner to fill them |
-| Does positioning emphasize proven value over revolution? | Wrong message for the early majority | Reframe: evolution, not revolution |
-| Is the distribution channel aligned with pragmatist buying behavior? | You reach visionaries, not pragmatists | Sell through analysts, integrators, references, channel |
-| Are adoption metrics accelerating (entering the tornado)? | Still stuck before the chasm | Re-check the rows above -- something is still early-market |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل اخترنا رأس جسر واحدًا ضيق التعريف بمشكلة عاجلة ومكلفة؟ | Have we chosen a single, narrowly defined beachhead with an urgent, expensive problem? | You're in the chasm | Define one narrow target market; resist multiple beachheads |
+| 2 | هل يمكننا فعلًا أن نهيمن على هذه الشريحة؟ | Can we plausibly dominate this segment? | Wrong beachhead | Choose a narrower or different segment |
+| 3 | هل لدينا 10 عملاء مرجعيين أو أكثر من الشريحة نفسها؟ | Do we have 10+ reference customers from that exact segment? | Pragmatists won't buy | Build lighthouse customers and case studies |
+| 4 | هل المنتج الكامل مكتمل، والشراكات قائمة لسد الفجوات؟ | Is the whole product complete -- partnerships in place to fill the gaps? | Product won't meet pragmatist needs | Identify generic-to-augmented gaps, partner to fill them |
+| 5 | هل يركز التموضع على القيمة المثبتة لا على الثورة؟ | Does positioning emphasize proven value over revolution? | Wrong message for the early majority | Reframe: evolution, not revolution |
+| 6 | هل قناة التوزيع متوافقة مع سلوك الشراء عند العملاء العمليين؟ | Is the distribution channel aligned with pragmatist buying behavior? | You reach visionaries, not pragmatists | Sell through analysts, integrators, references, channel |
+| 7 | هل مقاييس التبني متسارعة (دخول الإعصار)؟ | Are adoption metrics accelerating (entering the tornado)? | Still stuck before the chasm | Re-check the rows above -- something is still early-market |

@@ -16,13 +16,13 @@ Always state the current score, which diagnostic rows failed, and the specific f
 ## Quick Diagnostic (8 بنود)
 Audit any microinteraction:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Is there a clear, discoverable trigger? | Users cannot initiate the interaction | Add a visible control or affordance |
-| Does the trigger show its current state? | Users cannot tell if it is on, off, or loading | Add distinct visual states for every trigger state |
-| Are the rules simple and predictable? | Users are confused by what happened | Simplify rules; match platform conventions |
-| Is there immediate feedback? | Users question whether their action worked | Add visual response within 100ms |
-| Does feedback match the event's significance? | Small actions feel dramatic, or big results feel trivial | Scale feedback to event importance |
-| Does the interaction evolve over time? | Power users still see beginner hints | Add progressive reduction through long loops |
-| Is the interaction free of unnecessary modes? | Users perform the wrong action in the wrong mode | Remove modes or make the current mode highly visible |
-| Could a first-time user figure it out without help? | Interaction needs explanation | Simplify or add a one-time hint via long loop |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل يوجد محفز واضح يسهل اكتشافه؟ | Is there a clear, discoverable trigger? | Users cannot initiate the interaction | Add a visible control or affordance |
+| 2 | هل يُظهر المحفز حالته الحالية؟ | Does the trigger show its current state? | Users cannot tell if it is on, off, or loading | Add distinct visual states for every trigger state |
+| 3 | هل القواعد بسيطة ويمكن توقعها؟ | Are the rules simple and predictable? | Users are confused by what happened | Simplify rules; match platform conventions |
+| 4 | هل توجد تغذية راجعة فورية؟ | Is there immediate feedback? | Users question whether their action worked | Add visual response within 100ms |
+| 5 | هل تتناسب التغذية الراجعة مع أهمية الحدث؟ | Does feedback match the event's significance? | Small actions feel dramatic, or big results feel trivial | Scale feedback to event importance |
+| 6 | هل يتطور التفاعل مع الوقت؟ | Does the interaction evolve over time? | Power users still see beginner hints | Add progressive reduction through long loops |
+| 7 | هل التفاعل خالٍ من الأوضاع غير الضرورية؟ | Is the interaction free of unnecessary modes? | Users perform the wrong action in the wrong mode | Remove modes or make the current mode highly visible |
+| 8 | هل يفهمه مستخدم لأول مرة دون مساعدة؟ | Could a first-time user figure it out without help? | Interaction needs explanation | Simplify or add a one-time hint via long loop |

@@ -151,12 +151,12 @@ See [references/solid-principles.md](references/solid-principles.md) when applyi
 See [references/boundaries.md](references/boundaries.md) when deciding where to draw a boundary, choosing full vs. partial, or applying the Humble Object pattern — also covers services as boundaries, test boundaries, and Main as the ultimate plugin.
 
 ## Quick Diagnostic (7 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can you test business rules without DB, web server, or framework? | Rules coupled to infrastructure | Extract entities and use cases behind interfaces; mock outer layers |
-| Do all source dependencies point inward? | Dependency Rule violated | Introduce boundary interfaces; invert the offending dependency |
-| Can you swap the database without touching business logic? | Persistence leaking inward | Repository pattern; isolate persistence in adapters |
-| Are Use Cases independent of delivery mechanism? | Use Cases know HTTP/CLI/queues | Use plain DTOs in Use Case signatures |
-| Is the framework confined to the outermost circle? | Framework is your architecture | Wrap framework calls behind interfaces; push to the edges |
-| Is the component graph cycle-free? | Circular dependencies exist | Apply ADP: DIP or new components to break every cycle |
-| Does Main (composition root) wire all dependencies? | Concrete classes instantiated in inner circles | Move construction to Main; use DI or factories |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل يمكن اختبار قواعد العمل دون قاعدة بيانات أو خادم ويب أو إطار عمل؟ | Can you test business rules without DB, web server, or framework? | Rules coupled to infrastructure | Extract entities and use cases behind interfaces; mock outer layers |
+| 2 | هل تتجه كل اعتماديات الكود المصدري إلى الداخل؟ | Do all source dependencies point inward? | Dependency Rule violated | Introduce boundary interfaces; invert the offending dependency |
+| 3 | هل يمكن استبدال قاعدة البيانات دون لمس منطق العمل؟ | Can you swap the database without touching business logic? | Persistence leaking inward | Repository pattern; isolate persistence in adapters |
+| 4 | هل حالات الاستخدام مستقلة عن آلية التسليم؟ | Are Use Cases independent of delivery mechanism? | Use Cases know HTTP/CLI/queues | Use plain DTOs in Use Case signatures |
+| 5 | هل الإطار محصور في الدائرة الخارجية؟ | Is the framework confined to the outermost circle? | Framework is your architecture | Wrap framework calls behind interfaces; push to the edges |
+| 6 | هل مخطط المكونات خالٍ من الحلقات؟ | Is the component graph cycle-free? | Circular dependencies exist | Apply ADP: DIP or new components to break every cycle |
+| 7 | هل يربط جذر التركيب (Main) كل الاعتماديات؟ | Does Main (composition root) wire all dependencies? | Concrete classes instantiated in inner circles | Move construction to Main; use DI or factories |

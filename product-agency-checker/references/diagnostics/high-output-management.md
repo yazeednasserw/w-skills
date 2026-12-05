@@ -15,13 +15,13 @@
 - **0-2:** No 1:1s, no indicators, firefighting as the operating mode, output invisible and unmeasured
 
 ## Quick Diagnostic (8 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can you state your team's output in one sentence? | You are managing activity | Define output; build 4-6 indicators around it |
-| Does every quantity metric have a quality pair? | The number is being gamed already | Pair it: throughput with escapes, closes with reopens |
-| Do you know your team's limiting step? | Flow is built around the wrong constraint | Find where work queues longest; schedule around it |
-| Did your reports set the agendas of their last 1:1s? | You ran status meetings instead | Hand the agenda to the subordinate; you take the notes |
-| Is 1:1 frequency set by task-relevant maturity? | Someone is over- or under-managed | Weekly for new-to-task, monthly for veterans |
-| Was your last big decision made at the lowest competent level? | Rank decided; knowledge watched | Name decider, consulted, and ratifier before the meeting |
-| Would your team set the same OKRs if pay weren't attached? | Objectives are sandbagged | Decouple OKRs from the compensation formula |
-| Have you personally taught your team anything this quarter? | Highest-leverage activity skipped | Schedule a manager-taught course now |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تستطيع وصف مخرجات فريقك في جملة واحدة؟ | Can you state your team's output in one sentence? | You are managing activity | Define output; build 4-6 indicators around it |
+| 2 | هل لكل مقياس كمّي مقياس جودة يقابله؟ | Does every quantity metric have a quality pair? | The number is being gamed already | Pair it: throughput with escapes, closes with reopens |
+| 3 | هل تعرف الخطوة المقيِّدة في عمل فريقك؟ | Do you know your team's limiting step? | Flow is built around the wrong constraint | Find where work queues longest; schedule around it |
+| 4 | هل وضع مرؤوسوك أجندة لقاءاتهم الفردية الأخيرة؟ | Did your reports set the agendas of their last 1:1s? | You ran status meetings instead | Hand the agenda to the subordinate; you take the notes |
+| 5 | هل يتحدد تكرار اللقاءات الفردية بنضج الشخص في مهمته؟ | Is 1:1 frequency set by task-relevant maturity? | Someone is over- or under-managed | Weekly for new-to-task, monthly for veterans |
+| 6 | هل اتُّخذ آخر قرار كبير عند أدنى مستوى كفء؟ | Was your last big decision made at the lowest competent level? | Rank decided; knowledge watched | Name decider, consulted, and ratifier before the meeting |
+| 7 | هل يضع فريقك الأهداف نفسها (OKRs) لو لم تُربط بالرواتب؟ | Would your team set the same OKRs if pay weren't attached? | Objectives are sandbagged | Decouple OKRs from the compensation formula |
+| 8 | هل علّمت فريقك شيئًا بنفسك هذا الربع؟ | Have you personally taught your team anything this quarter? | Highest-leverage activity skipped | Schedule a manager-taught course now |

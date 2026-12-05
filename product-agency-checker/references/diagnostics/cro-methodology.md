@@ -11,12 +11,12 @@
 ## Quick Diagnostic (7 بنود)
 Audit any landing page or conversion flow:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Do we know the ONE action visitors should take? | Page lacks focus | Define a single conversion goal; remove competing CTAs |
-| Have we researched (not guessed) why visitors don't convert? | Optimization built on assumptions | Run exit surveys, analyze chat logs and tickets |
-| Do we have an O/CO table? | Objections go unanswered | Build it from research; place counters at friction points |
-| Is the value proposition clear within 5 seconds? | Visitors bounce before understanding | Run a 5-second test; rewrite headline in customer language |
-| Are persuasion assets visible (testimonials, awards, guarantees)? | Claims without proof aren't believed | Audit assets, acquire missing ones, display prominently |
-| Have we mapped the funnel for blocked arteries? | Optimizing the wrong page | Map traffic per stage, compare to benchmarks, prioritize |
-| Is the path free of UX blockers (speed, mobile, form length)? | Friction kills converts who already decided to act | Fix load time, mobile layout, and over-long forms first |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل نعرف الفعل الواحد الذي يجب أن يقوم به الزائر؟ | Do we know the ONE action visitors should take? | Page lacks focus | Define a single conversion goal; remove competing CTAs |
+| 2 | هل بحثنا (لا خمّنّا) لماذا لا يتحول الزوار؟ | Have we researched (not guessed) why visitors don't convert? | Optimization built on assumptions | Run exit surveys, analyze chat logs and tickets |
+| 3 | هل لدينا جدول الاعتراضات وردودها (O/CO)؟ | Do we have an O/CO table? | Objections go unanswered | Build it from research; place counters at friction points |
+| 4 | هل عرض القيمة واضح خلال 5 ثوانٍ؟ | Is the value proposition clear within 5 seconds? | Visitors bounce before understanding | Run a 5-second test; rewrite headline in customer language |
+| 5 | هل عناصر الإقناع ظاهرة (شهادات، وجوائز، وضمانات)؟ | Are persuasion assets visible (testimonials, awards, guarantees)? | Claims without proof aren't believed | Audit assets, acquire missing ones, display prominently |
+| 6 | هل رسمنا القمع بحثًا عن نقاط الانسداد؟ | Have we mapped the funnel for blocked arteries? | Optimizing the wrong page | Map traffic per stage, compare to benchmarks, prioritize |
+| 7 | هل المسار خالٍ من عوائق التجربة (السرعة، والجوال، وطول النموذج)؟ | Is the path free of UX blockers (speed, mobile, form length)? | Friction kills converts who already decided to act | Fix load time, mobile layout, and over-long forms first |

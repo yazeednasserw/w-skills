@@ -16,10 +16,10 @@
 Report the current score, which diagnostic rows fail, and the specific ERRC/Six-Paths moves needed to reach 10/10.
 
 ## Quick Diagnostic (5 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Does the Strategy Canvas show a different curve? | Still in the red ocean | Apply the ERRC framework |
-| Are we eliminating AND creating? | Not value innovation | Use all four actions |
-| Are we breaking the value-cost trade-off? | Traditional competition | Identify over-served factors to cut |
-| Are we converting non-customers? | Fighting for existing share | Map the three tiers of non-customers |
-| Is there a leap in buyer utility? | Incremental improvement | Aim for 10x on key utility levers |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل يُظهر مخطط الاستراتيجية منحنى قيمة مختلفًا؟ | Does the Strategy Canvas show a different curve? | Still in the red ocean | Apply the ERRC framework |
+| 2 | هل نحذف ونُنشئ معًا؟ | Are we eliminating AND creating? | Not value innovation | Use all four actions |
+| 3 | هل نكسر المفاضلة بين القيمة والتكلفة؟ | Are we breaking the value-cost trade-off? | Traditional competition | Identify over-served factors to cut |
+| 4 | هل نحوّل غير العملاء إلى عملاء؟ | Are we converting non-customers? | Fighting for existing share | Map the three tiers of non-customers |
+| 5 | هل توجد قفزة في منفعة المشتري؟ | Is there a leap in buyer utility? | Incremental improvement | Aim for 10x on key utility levers |

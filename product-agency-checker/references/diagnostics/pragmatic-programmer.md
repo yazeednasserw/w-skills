@@ -14,12 +14,12 @@
 Always state the score, name the failing diagnostic rows, and give the specific fix from the Action column to reach 10/10.
 
 ## Quick Diagnostic (7 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can I change the database without touching business logic? | Orthogonality violation | Introduce repository/adapter pattern |
-| Do I have an end-to-end slice working? | Missing tracer bullet | Build one vertical slice before expanding |
-| Is every business rule defined in exactly one place? | DRY violation | Identify the authoritative source; remove duplicates |
-| Would a new developer call this codebase "clean"? | Broken windows present | Schedule a dedicated cleanup sprint |
-| Do my estimates include ranges and confidence levels? | Estimation problem | Switch to PERT or range-based estimates |
-| Can I roll back this deployment in under 5 minutes? | Reversibility gap | Add feature flags and blue-green deploys |
-| Am I learning something new every week? | Knowledge portfolio stagnant | Schedule weekly learning time and track it |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل أستطيع تغيير قاعدة البيانات دون لمس منطق العمل؟ | Can I change the database without touching business logic? | Orthogonality violation | Introduce repository/adapter pattern |
+| 2 | هل لدي شريحة تعمل من الطرف إلى الطرف؟ | Do I have an end-to-end slice working? | Missing tracer bullet | Build one vertical slice before expanding |
+| 3 | هل كل قاعدة عمل معرّفة في مكان واحد فقط؟ | Is every business rule defined in exactly one place? | DRY violation | Identify the authoritative source; remove duplicates |
+| 4 | هل سيصف مطور جديد هذا الكود بأنه «نظيف»؟ | Would a new developer call this codebase "clean"? | Broken windows present | Schedule a dedicated cleanup sprint |
+| 5 | هل تتضمن تقديراتي نطاقات ومستويات ثقة؟ | Do my estimates include ranges and confidence levels? | Estimation problem | Switch to PERT or range-based estimates |
+| 6 | هل أستطيع التراجع عن هذا النشر في أقل من 5 دقائق؟ | Can I roll back this deployment in under 5 minutes? | Reversibility gap | Add feature flags and blue-green deploys |
+| 7 | هل أتعلم شيئًا جديدًا كل أسبوع؟ | Am I learning something new every week? | Knowledge portfolio stagnant | Schedule weekly learning time and track it |

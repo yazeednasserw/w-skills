@@ -138,15 +138,15 @@ See [references/small-teams-execution.md](references/small-teams-execution.md) w
 See [references/opinionated-software.md](references/opinionated-software.md) when responding to feature requests or removing settings, and [references/ux-ui-copy.md](references/ux-ui-copy.md) when writing interface copy, empty states, or error messages.
 
 ## Quick Diagnostic (8 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Is there a fixed time constraint on this work? | Scope expands indefinitely | Set a six-week (or smaller) appetite first |
-| Is the work shaped (rough, solved, bounded)? | Scope problems surface mid-build | Define problem, appetite, solution, rabbit holes, no-gos |
-| Can a team of 2-3 people do this? | Too big | Break into independent six-week bets |
-| Said no to at least 5 things this cycle? | Building too much | Cut ruthlessly at the betting table |
-| Is the team figuring out its own tasks? | Micromanagement; team not empowered | Hand off shaped pitches, not task lists |
-| Tracking progress with hill charts? | False precision masks uncertainty | Switch to uphill (figuring out) vs. downhill (executing) |
-| Is there a cool-down after this cycle? | Burnout; no cleanup time | Schedule two unstructured weeks between cycles |
-| Does the software have a clear opinion here? | Decisions deferred to users via preferences | Pick the best default; remove the setting |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل للعمل سقف زمني ثابت؟ | Is there a fixed time constraint on this work? | Scope expands indefinitely | Set a six-week (or smaller) appetite first |
+| 2 | هل العمل مُشكَّل (خطوطه العريضة واضحة، ومحلول، ومحدود)؟ | Is the work shaped (rough, solved, bounded)? | Scope problems surface mid-build | Define problem, appetite, solution, rabbit holes, no-gos |
+| 3 | هل يستطيع فريق من 2 إلى 3 أشخاص إنجازه؟ | Can a team of 2-3 people do this? | Too big | Break into independent six-week bets |
+| 4 | هل رفضنا خمسة أشياء على الأقل في هذه الدورة؟ | Said no to at least 5 things this cycle? | Building too much | Cut ruthlessly at the betting table |
+| 5 | هل يحدد الفريق مهامه بنفسه؟ | Is the team figuring out its own tasks? | Micromanagement; team not empowered | Hand off shaped pitches, not task lists |
+| 6 | هل نتابع التقدم بمخططات التل (hill charts)؟ | Tracking progress with hill charts? | False precision masks uncertainty | Switch to uphill (figuring out) vs. downhill (executing) |
+| 7 | هل توجد فترة تهدئة بعد هذه الدورة؟ | Is there a cool-down after this cycle? | Burnout; no cleanup time | Schedule two unstructured weeks between cycles |
+| 8 | هل للبرنامج رأي واضح في هذه النقطة؟ | Does the software have a clear opinion here? | Decisions deferred to users via preferences | Pick the best default; remove the setting |
 
 See [references/case-studies.md](references/case-studies.md) for end-to-end worked scenarios when you want a model to follow — adopting Shape Up, resisting feature creep, and replacing status meetings with hill charts.

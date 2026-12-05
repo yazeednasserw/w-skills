@@ -15,13 +15,13 @@
 - **0-2:** Big-bang launch to everyone at once, vanity signups, no hard-side strategy, no liquidity measures
 
 ## Quick Diagnostic (8 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can you name your first atomic network (who, where, how many)? | You're launching to a market, not a network | Constrain by geography, org, or interest until self-sustaining |
-| Is the magic moment defined and instrumented? | You can't tell live networks from dead ones | Define it, measure it per network, gate expansion on it |
-| Do you know who your hard side is and why they stay? | Supply churns and the easy side follows it out | Map money/status/utility motivations; build for them first |
-| Does the product deliver value to its very first user? | Pure chicken-and-egg with no wedge | Add come-for-the-tool value or flintstone the gap |
-| Is there a written playbook for tipping the next network? | Every launch is an expensive one-off bet | Codify invites, subsidies, and seeding from launch #1 |
-| Are you measuring liquidity (fill rate, time-to-match)? | Growth optics hide network health | Add per-network density metrics to the core dashboard |
-| Do you know which ceiling will hit first? | The stall will arrive as a mystery | Model saturation, CAC creep, and quality decay now |
-| Is anything defending the hard side from rivals? | Cherry-pickers will peel off your best segments | Deepen hard-side economics and pro tooling |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تستطيع تسمية شبكتك الذرية الأولى (من، وأين، وكم)؟ | Can you name your first atomic network (who, where, how many)? | You're launching to a market, not a network | Constrain by geography, org, or interest until self-sustaining |
+| 2 | هل لحظة السحر معرّفة ومقاسة؟ | Is the magic moment defined and instrumented? | You can't tell live networks from dead ones | Define it, measure it per network, gate expansion on it |
+| 3 | هل تعرف الطرف الأصعب في شبكتك ولماذا يبقى؟ | Do you know who your hard side is and why they stay? | Supply churns and the easy side follows it out | Map money/status/utility motivations; build for them first |
+| 4 | هل يقدّم المنتج قيمة لأول مستخدم له؟ | Does the product deliver value to its very first user? | Pure chicken-and-egg with no wedge | Add come-for-the-tool value or flintstone the gap |
+| 5 | هل يوجد دليل مكتوب لقلب الشبكة التالية؟ | Is there a written playbook for tipping the next network? | Every launch is an expensive one-off bet | Codify invites, subsidies, and seeding from launch #1 |
+| 6 | هل تقيس السيولة (نسبة التلبية، وزمن المطابقة)؟ | Are you measuring liquidity (fill rate, time-to-match)? | Growth optics hide network health | Add per-network density metrics to the core dashboard |
+| 7 | هل تعرف أي سقف ستصطدم به أولًا؟ | Do you know which ceiling will hit first? | The stall will arrive as a mystery | Model saturation, CAC creep, and quality decay now |
+| 8 | هل يحمي شيء الطرف الأصعب من المنافسين؟ | Is anything defending the hard side from rivals? | Cherry-pickers will peel off your best segments | Deepen hard-side economics and pro tooling |

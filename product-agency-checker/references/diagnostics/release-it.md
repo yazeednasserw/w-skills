@@ -11,13 +11,13 @@
 ## Quick Diagnostic (8 بنود)
 Audit any production system:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Does every outbound call have a timeout? | Calls hang, blocking threads | Add connect and read timeouts everywhere |
-| Are circuit breakers on critical dependencies? | One failure takes down the system | Add breakers with tuned thresholds |
-| Are pools isolated per dependency? | Failures cross-contaminate | Implement bulkheads with dedicated pools |
-| Can you deploy without downtime? | Deployments cause outages | Rolling, blue-green, or canary deployment |
-| Do health checks verify dependencies? | Dead instances receive traffic | Deep health checks testing DB, cache, queue |
-| Are logs, metrics, and traces correlated? | Debugging means manual log searches | Distributed tracing with correlated IDs |
-| Have you load-tested beyond expected peak? | Unknown failure mode under real load | Test to 2-3x peak; document the breaking point |
-| Do you practice failure injection? | Resilience is theoretical | Start chaos engineering with low-risk experiments |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل لكل اتصال خارجي مهلة؟ | Does every outbound call have a timeout? | Calls hang, blocking threads | Add connect and read timeouts everywhere |
+| 2 | هل توجد قواطع دائرة على الاعتماديات الحرجة؟ | Are circuit breakers on critical dependencies? | One failure takes down the system | Add breakers with tuned thresholds |
+| 3 | هل مجمّعات الاتصال معزولة لكل اعتمادية؟ | Are pools isolated per dependency? | Failures cross-contaminate | Implement bulkheads with dedicated pools |
+| 4 | هل تستطيع النشر دون توقف الخدمة؟ | Can you deploy without downtime? | Deployments cause outages | Rolling, blue-green, or canary deployment |
+| 5 | هل تتحقق فحوص الصحة من الاعتماديات؟ | Do health checks verify dependencies? | Dead instances receive traffic | Deep health checks testing DB, cache, queue |
+| 6 | هل السجلات والمقاييس والتتبعات مترابطة؟ | Are logs, metrics, and traces correlated? | Debugging means manual log searches | Distributed tracing with correlated IDs |
+| 7 | هل اختبرت الحمل بما يتجاوز الذروة المتوقعة؟ | Have you load-tested beyond expected peak? | Unknown failure mode under real load | Test to 2-3x peak; document the breaking point |
+| 8 | هل تتدرب على حقن الأعطال؟ | Do you practice failure injection? | Resilience is theoretical | Start chaos engineering with low-risk experiments |

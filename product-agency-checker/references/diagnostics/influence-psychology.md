@@ -16,12 +16,12 @@
 ## Quick Diagnostic (7 بنود)
 Audit any persuasive element:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Which principle(s) am I using? | You're relying on luck | Explicitly design for influence |
-| Am I combining principles? | Missing leverage | Layer multiple principles |
-| Is this claim/tactic truthful? | You're manipulating | Remove or replace with truth |
-| Does it help the user (not just convert)? | You're exploiting, not persuading | Realign the tactic with the user's goal |
-| Would it still work if the user knew the strategy? | The tactic relies on deception | Replace with a transparent version |
-| Can users easily reverse the decision? | Ethical concern | Add clear opt-outs |
-| Safe for vulnerable users (children, elderly, distressed)? | Heightened-harm risk | Apply ethics.md safeguards or exclude them |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | أي مبدأ أو مبادئ أستخدم؟ | Which principle(s) am I using? | You're relying on luck | Explicitly design for influence |
+| 2 | هل أجمع بين أكثر من مبدأ؟ | Am I combining principles? | Missing leverage | Layer multiple principles |
+| 3 | هل هذا الادعاء أو الأسلوب صادق؟ | Is this claim/tactic truthful? | You're manipulating | Remove or replace with truth |
+| 4 | هل يساعد المستخدم، لا يرفع التحويل فقط؟ | Does it help the user (not just convert)? | You're exploiting, not persuading | Realign the tactic with the user's goal |
+| 5 | هل سينجح لو عرف المستخدم الأسلوب؟ | Would it still work if the user knew the strategy? | The tactic relies on deception | Replace with a transparent version |
+| 6 | هل يستطيع المستخدم التراجع عن القرار بسهولة؟ | Can users easily reverse the decision? | Ethical concern | Add clear opt-outs |
+| 7 | هل هو آمن للفئات الهشة (الأطفال، وكبار السن، ومن يمرون بضائقة)؟ | Safe for vulnerable users (children, elderly, distressed)? | Heightened-harm risk | Apply ethics.md safeguards or exclude them |

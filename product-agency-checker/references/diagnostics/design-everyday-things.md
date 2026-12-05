@@ -11,10 +11,10 @@
 ## Quick Diagnostic (5 بنود)
 Audit any design:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Can users figure out what to do? | Poor discoverability | Add signifiers, improve affordances |
-| Do users understand what happened? | Gulf of evaluation too wide | Add feedback, show system state |
-| Can users recover from errors? | No error tolerance | Add undo, confirmation, clear messages |
-| Does the control layout match the output? | Poor mapping | Reorganize controls to match spatial layout |
-| Are impossible/irrelevant options hidden? | Missing constraints | Disable, hide, or remove invalid options |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل يعرف المستخدم ماذا يفعل؟ | Can users figure out what to do? | Poor discoverability | Add signifiers, improve affordances |
+| 2 | هل يفهم المستخدم ما الذي حدث؟ | Do users understand what happened? | Gulf of evaluation too wide | Add feedback, show system state |
+| 3 | هل يستطيع المستخدم التعافي من الأخطاء؟ | Can users recover from errors? | No error tolerance | Add undo, confirmation, clear messages |
+| 4 | هل ترتيب أدوات التحكم يطابق ما تتحكم فيه؟ | Does the control layout match the output? | Poor mapping | Reorganize controls to match spatial layout |
+| 5 | هل الخيارات المستحيلة أو غير المعنية مخفية؟ | Are impossible/irrelevant options hidden? | Missing constraints | Disable, hide, or remove invalid options |

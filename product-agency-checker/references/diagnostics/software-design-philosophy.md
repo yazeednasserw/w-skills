@@ -16,13 +16,13 @@
 Always state the current score, the diagnostic rows that failed, and the specific change each one needs to reach 10/10.
 
 ## Quick Diagnostic (8 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can you describe each module in one sentence? | Modules do too much or lack purpose | Split into coherent, describable responsibilities |
-| Are interfaces simpler than implementations? | Modules are shallow — complexity leaks outward | Hide more; merge shallow classes into deeper ones |
-| Can you change an implementation without affecting callers? | Information is leaking across boundaries | Encapsulate the leaked knowledge in one module |
-| Do interface comments describe the abstraction? | Design intent lost; module will be misused | Document what the module promises, not how it works |
-| Is design discussion part of code reviews? | Reviews catch bugs but not complexity growth | Add "does this reduce complexity?" to review criteria |
-| Does each module hide an important design decision? | Modules organized around code, not information | Reorganize so each module owns specific knowledge |
-| Can a newcomer understand module boundaries without reading implementations? | Abstractions undocumented or leaky | Improve interface comments; simplify interfaces |
-| Are you spending 10-20% of time on design improvement? | Debt accumulates with every feature | Include design improvement in every PR |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تستطيع وصف كل وحدة في جملة واحدة؟ | Can you describe each module in one sentence? | Modules do too much or lack purpose | Split into coherent, describable responsibilities |
+| 2 | هل الواجهات أبسط من تنفيذها؟ | Are interfaces simpler than implementations? | Modules are shallow — complexity leaks outward | Hide more; merge shallow classes into deeper ones |
+| 3 | هل تستطيع تغيير التنفيذ دون أن يتأثر من يستدعيه؟ | Can you change an implementation without affecting callers? | Information is leaking across boundaries | Encapsulate the leaked knowledge in one module |
+| 4 | هل تصف تعليقات الواجهة التجريد لا التنفيذ؟ | Do interface comments describe the abstraction? | Design intent lost; module will be misused | Document what the module promises, not how it works |
+| 5 | هل نقاش التصميم جزء من مراجعات الكود؟ | Is design discussion part of code reviews? | Reviews catch bugs but not complexity growth | Add "does this reduce complexity?" to review criteria |
+| 6 | هل تخفي كل وحدة قرار تصميم مهمًا؟ | Does each module hide an important design decision? | Modules organized around code, not information | Reorganize so each module owns specific knowledge |
+| 7 | هل يفهم القادم الجديد حدود الوحدات دون قراءة تنفيذها؟ | Can a newcomer understand module boundaries without reading implementations? | Abstractions undocumented or leaky | Improve interface comments; simplify interfaces |
+| 8 | هل تقضي 10 إلى 20% من الوقت في تحسين التصميم؟ | Are you spending 10-20% of time on design improvement? | Debt accumulates with every feature | Include design improvement in every PR |

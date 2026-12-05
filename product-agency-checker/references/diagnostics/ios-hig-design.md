@@ -11,11 +11,11 @@
 ## Quick Diagnostic (6 بنود)
 Audit any iOS interface design:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Does the layout respect safe areas on all device sizes? | Content hidden behind hardware | Audit on iPhone SE and Pro Max; fix insets |
-| Are all touch targets at least 44 x 44pt? | Mis-taps and accessibility failures | Increase tap areas; `.frame(minWidth: 44, minHeight: 44)` |
-| Does the app work fully in Dark Mode? | Broken/unreadable UI for Dark Mode users | Replace hardcoded colors with semantic system colors |
-| Does text scale properly with Dynamic Type? | Excludes low-vision users | Use semantic text styles; test at largest setting |
-| Can a VoiceOver user complete every task? | App inaccessible to blind users | Add labels, values, hints to all interactive elements |
-| Are navigation patterns native iOS? | App feels foreign | Replace hamburger menus with tab bars; standard push/modal navigation |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل يحترم التخطيط المناطق الآمنة على كل مقاسات الأجهزة؟ | Does the layout respect safe areas on all device sizes? | Content hidden behind hardware | Audit on iPhone SE and Pro Max; fix insets |
+| 2 | هل كل أهداف اللمس 44 × 44 نقطة على الأقل؟ | Are all touch targets at least 44 x 44pt? | Mis-taps and accessibility failures | Increase tap areas; `.frame(minWidth: 44, minHeight: 44)` |
+| 3 | هل يعمل التطبيق كاملًا في الوضع الداكن؟ | Does the app work fully in Dark Mode? | Broken/unreadable UI for Dark Mode users | Replace hardcoded colors with semantic system colors |
+| 4 | هل يتدرج النص كما يجب مع النص الديناميكي (Dynamic Type)؟ | Does text scale properly with Dynamic Type? | Excludes low-vision users | Use semantic text styles; test at largest setting |
+| 5 | هل يستطيع مستخدم VoiceOver إتمام كل مهمة؟ | Can a VoiceOver user complete every task? | App inaccessible to blind users | Add labels, values, hints to all interactive elements |
+| 6 | هل أنماط التنقل أصلية في iOS؟ | Are navigation patterns native iOS? | App feels foreign | Replace hamburger menus with tab bars; standard push/modal navigation |

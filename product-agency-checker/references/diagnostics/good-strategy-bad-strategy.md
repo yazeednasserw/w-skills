@@ -15,13 +15,13 @@
 - **0-2 (0-1 pass):** Pure bad strategy — buzzword fluff, dog's-dinner objective lists, denial of the real challenge
 
 ## Quick Diagnostic (8 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Does the document name the critical challenge? | Nothing can be evaluated or improved | Write the one-paragraph diagnosis before any goals |
-| Is there a guiding policy that rules out whole classes of action? | It is a platitude, not a policy | Add "therefore we will not..." statements until it bites |
-| Are actions coordinated and resource-backed? | It is a wish list | Give each action an owner, budget, date, and a reinforcing role |
-| Would the strategy be wrong for your nearest competitor? | It is generic fluff | Anchor it in your specific asymmetries and obstacles |
-| Is the first objective close enough to actually hit? | Blue-sky target; the team stalls | Set a proximate objective with an owner and a done-test |
-| Does the plan exploit a wave, asymmetry, or rival's inertia? | Strength is matched against strength | Find leverage: anticipation, pivot point, concentration |
-| Is there an explicit list of what you will not do? | Scope creeps back to everything | Write the no-list next to the action list |
-| Has anyone tried to destroy this strategy before adopting it? | First conclusions ship untested | Run create-destroy with a virtual panel of experts |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تسمّي الوثيقة التحدي الحرج؟ | Does the document name the critical challenge? | Nothing can be evaluated or improved | Write the one-paragraph diagnosis before any goals |
+| 2 | هل توجد سياسة موجِّهة تستبعد فئات كاملة من الأفعال؟ | Is there a guiding policy that rules out whole classes of action? | It is a platitude, not a policy | Add "therefore we will not..." statements until it bites |
+| 3 | هل الأفعال منسقة ومدعومة بالموارد؟ | Are actions coordinated and resource-backed? | It is a wish list | Give each action an owner, budget, date, and a reinforcing role |
+| 4 | هل تكون هذه الاستراتيجية خاطئة لأقرب منافس لك؟ | Would the strategy be wrong for your nearest competitor? | It is generic fluff | Anchor it in your specific asymmetries and obstacles |
+| 5 | هل الهدف الأول قريب بما يكفي لتحقيقه فعلًا؟ | Is the first objective close enough to actually hit? | Blue-sky target; the team stalls | Set a proximate objective with an owner and a done-test |
+| 6 | هل تستثمر الخطة موجة أو ميزة غير متكافئة أو جمود منافس؟ | Does the plan exploit a wave, asymmetry, or rival's inertia? | Strength is matched against strength | Find leverage: anticipation, pivot point, concentration |
+| 7 | هل توجد قائمة صريحة بما لن تفعله؟ | Is there an explicit list of what you will not do? | Scope creeps back to everything | Write the no-list next to the action list |
+| 8 | هل حاول أحد هدم هذه الاستراتيجية قبل اعتمادها؟ | Has anyone tried to destroy this strategy before adopting it? | First conclusions ship untested | Run create-destroy with a virtual panel of experts |

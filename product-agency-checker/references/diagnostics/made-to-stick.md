@@ -11,13 +11,13 @@
 ## Quick Diagnostic (6 بنود)
 The single scoring instrument. Score each trait 1-10, fix the lowest, then re-score:
 
-| Trait | Question | If weak | Fix |
-|-------|----------|---------|-----|
-| **Simple** | Can I state the core in one sentence? | Too complex | Find the Commander's Intent |
-| **Unexpected** | Would this surprise someone? | Predictable = forgettable | Find the counterintuitive angle |
-| **Concrete** | Can I picture it happening? | Too abstract | Add specific, sensory details |
-| **Credible** | Why should someone believe this? | No credibility | Add proof, examples, Sinatra Test |
-| **Emotional** | Does it make me feel something? | Purely logical | Focus on one person, not statistics |
-| **Stories** | Is there a story? | List of facts | Wrap in character + problem + resolution |
+| # | البند | Trait | Question | If weak | Fix |
+|---|---|-------|----------|---------|-----|
+| 1 | **البساطة:** هل أستطيع صياغة الجوهر في جملة واحدة؟ | **Simple** | Can I state the core in one sentence? | Too complex | Find the Commander's Intent |
+| 2 | **المفاجأة:** هل سيفاجئ هذا أحدًا؟ | **Unexpected** | Would this surprise someone? | Predictable = forgettable | Find the counterintuitive angle |
+| 3 | **الملموسية:** هل أستطيع تخيّله يحدث أمامي؟ | **Concrete** | Can I picture it happening? | Too abstract | Add specific, sensory details |
+| 4 | **المصداقية:** لماذا يصدّق أحد هذا؟ | **Credible** | Why should someone believe this? | No credibility | Add proof, examples, Sinatra Test |
+| 5 | **العاطفة:** هل يجعلني أشعر بشيء؟ | **Emotional** | Does it make me feel something? | Purely logical | Focus on one person, not statistics |
+| 6 | **القصص:** هل توجد قصة؟ | **Stories** | Is there a story? | List of facts | Wrap in character + problem + resolution |
 
 Sum the six scores and band per [Scoring](#scoring) above.

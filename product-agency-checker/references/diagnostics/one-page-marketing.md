@@ -16,11 +16,11 @@
 | 9-10 | 8-9 | Every square specific, measurable, and ready for execution |
 
 ## Quick Diagnostic (6 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can you describe your ideal customer in one specific paragraph? | Targeting is too broad | Complete the PVP Index and avatar worksheet |
-| Can you complete: "We are the only _____ that _____"? | You lack a USP | Work through the USP creation process |
-| Do you know your CAC per channel? | Flying blind on media spend | Set up per-channel tracking; calculate CAC weekly |
-| Do you have a lead magnet converting at 20%+ on its landing page? | Lead capture is underperforming | Test new lead magnets; optimize the opt-in page |
-| Do you have an automated 5+ email sequence for new leads? | Leads go cold without nurture | Build a welcome sequence from the nurture templates |
-| Do you proactively ask for referrals with a script and system? | Your best channel is left to chance | Design a referral program from the referral frameworks |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تستطيع وصف عميلك المثالي في فقرة واحدة محددة؟ | Can you describe your ideal customer in one specific paragraph? | Targeting is too broad | Complete the PVP Index and avatar worksheet |
+| 2 | هل تستطيع إكمال الجملة: «نحن الوحيدون الذين _____ بحيث _____»؟ | Can you complete: "We are the only _____ that _____"? | You lack a USP | Work through the USP creation process |
+| 3 | هل تعرف تكلفة اكتساب العميل لكل قناة؟ | Do you know your CAC per channel? | Flying blind on media spend | Set up per-channel tracking; calculate CAC weekly |
+| 4 | هل لديك طُعم جذب (lead magnet) تتحول صفحته بنسبة 20% أو أكثر؟ | Do you have a lead magnet converting at 20%+ on its landing page? | Lead capture is underperforming | Test new lead magnets; optimize the opt-in page |
+| 5 | هل لديك سلسلة آلية من 5 رسائل أو أكثر للعملاء المحتملين الجدد؟ | Do you have an automated 5+ email sequence for new leads? | Leads go cold without nurture | Build a welcome sequence from the nurture templates |
+| 6 | هل تطلب الإحالات بمبادرة منك بنص ونظام واضحين؟ | Do you proactively ask for referrals with a script and system? | Your best channel is left to chance | Design a referral program from the referral frameworks |

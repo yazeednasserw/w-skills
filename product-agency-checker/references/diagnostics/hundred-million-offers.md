@@ -11,12 +11,12 @@
 ## Quick Diagnostic (7 بنود)
 Use this table to audit any existing offer:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Does the offer deliver 10x the price in perceived value? | Feels overpriced | Add bonuses or raise the Dream Outcome |
-| Is the market a starving crowd (pain + money + targetable + growing)? | Hard to sell regardless | Switch markets or narrow further |
-| Does the guarantee reverse the prospect's risk? | Fear blocks the sale | Add a guarantee that makes yes feel safe |
-| Are there at least 3 named bonuses with dollar values? | Offer feels thin | Create objection-killing bonuses |
-| Is there a real reason to act now? | "I'll think about it" | Add ethical scarcity/urgency with a real deadline |
-| Could a competitor offer the exact same thing? | Commodity; price war | Bundle elements that defy comparison |
-| Does the name say who it's for and what they get? | No self-selection | Rename using MAGIC |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل يقدم العرض قيمة متصورة تساوي عشرة أضعاف السعر؟ | Does the offer deliver 10x the price in perceived value? | Feels overpriced | Add bonuses or raise the Dream Outcome |
+| 2 | هل السوق جمهور جائع (ألم، ومال، وسهولة استهداف، ونمو)؟ | Is the market a starving crowd (pain + money + targetable + growing)? | Hard to sell regardless | Switch markets or narrow further |
+| 3 | هل ينقل الضمان المخاطرة عن العميل؟ | Does the guarantee reverse the prospect's risk? | Fear blocks the sale | Add a guarantee that makes yes feel safe |
+| 4 | هل توجد 3 مكافآت مسماة على الأقل بقيمة مالية؟ | Are there at least 3 named bonuses with dollar values? | Offer feels thin | Create objection-killing bonuses |
+| 5 | هل يوجد سبب حقيقي للفعل الآن؟ | Is there a real reason to act now? | "I'll think about it" | Add ethical scarcity/urgency with a real deadline |
+| 6 | هل يستطيع منافس تقديم الشيء نفسه بالضبط؟ | Could a competitor offer the exact same thing? | Commodity; price war | Bundle elements that defy comparison |
+| 7 | هل يقول اسم العرض لمن هو وماذا يحصلون؟ | Does the name say who it's for and what they get? | No self-selection | Rename using MAGIC |

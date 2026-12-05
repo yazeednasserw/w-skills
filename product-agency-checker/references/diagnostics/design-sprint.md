@@ -24,10 +24,10 @@ A plan missing the Decider, real users, or a same-day prototype caps at 6 — th
 ## Quick Diagnostic (5 بنود)
 Audit any sprint plan:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Do we have a Decider for full week? | Sprint will fail | Get commitment or postpone |
-| Is the problem important enough? | Waste of time | Only sprint on big challenges |
-| Can we prototype in 1 day? | Wrong problem for sprint | Choose more concrete problem |
-| Can we recruit 5 target users? | Can't test properly | Start recruiting now (2 weeks ahead) |
-| Will team commit to no interruptions? | Won't maintain focus | Get buy-in from leadership |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل لدينا صاحب قرار طوال الأسبوع؟ | Do we have a Decider for full week? | Sprint will fail | Get commitment or postpone |
+| 2 | هل المشكلة مهمة بما يكفي؟ | Is the problem important enough? | Waste of time | Only sprint on big challenges |
+| 3 | هل يمكن بناء النموذج الأولي في يوم واحد؟ | Can we prototype in 1 day? | Wrong problem for sprint | Choose more concrete problem |
+| 4 | هل يمكن استقطاب 5 مستخدمين من الفئة المستهدفة؟ | Can we recruit 5 target users? | Can't test properly | Start recruiting now (2 weeks ahead) |
+| 5 | هل سيلتزم الفريق بعدم المقاطعة؟ | Will team commit to no interruptions? | Won't maintain focus | Get buy-in from leadership |

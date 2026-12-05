@@ -17,11 +17,11 @@ Always state the current score, which diagnostic rows failed, and the specific f
 ## Quick Diagnostic (6 بنود)
 Audit any motivation system:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Can users choose what/when/how? | Autonomy violation | Add choices, flexibility, customization |
-| Can users see their progress? | No mastery signal | Add progress tracking, skill levels |
-| Is challenge matched to skill? | Boredom or anxiety | Implement adaptive difficulty |
-| Is there immediate feedback? | Can't improve | Add real-time response to actions |
-| Does the user know WHY this matters? | No purpose | Connect to mission, show impact |
-| Are we using "if-then" rewards? | Extrinsic crowding-out | Switch to "now-that" or intrinsic design |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل يختار المستخدم ماذا يفعل ومتى وكيف؟ | Can users choose what/when/how? | Autonomy violation | Add choices, flexibility, customization |
+| 2 | هل يرى المستخدم تقدمه؟ | Can users see their progress? | No mastery signal | Add progress tracking, skill levels |
+| 3 | هل يناسب التحدي مستوى المهارة؟ | Is challenge matched to skill? | Boredom or anxiety | Implement adaptive difficulty |
+| 4 | هل توجد تغذية راجعة فورية؟ | Is there immediate feedback? | Can't improve | Add real-time response to actions |
+| 5 | هل يعرف المستخدم لماذا يهم هذا؟ | Does the user know WHY this matters? | No purpose | Connect to mission, show impact |
+| 6 | هل نستخدم مكافآت مشروطة («إن فعلت كذا فلك كذا»)؟ | Are we using "if-then" rewards? | Extrinsic crowding-out | Switch to "now-that" or intrinsic design |

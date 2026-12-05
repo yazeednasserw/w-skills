@@ -11,9 +11,9 @@
 ## Quick Diagnostic (4 بنود)
 Audit any product feature:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| What's the internal trigger? | Users need reminders to use it | Research user emotions |
-| Is the action dead simple? | Users start but don't complete | Remove friction |
-| Is the reward variable? | Users get bored | Add unpredictability |
-| Does investment load next trigger? | Users don't return | Connect investment to triggers |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | ما المحفز الداخلي؟ | What's the internal trigger? | Users need reminders to use it | Research user emotions |
+| 2 | هل الفعل بسيط جدًا؟ | Is the action dead simple? | Users start but don't complete | Remove friction |
+| 3 | هل المكافأة متغيرة؟ | Is the reward variable? | Users get bored | Add unpredictability |
+| 4 | هل يجهّز الاستثمار المحفز التالي؟ | Does investment load next trigger? | Users don't return | Connect investment to triggers |

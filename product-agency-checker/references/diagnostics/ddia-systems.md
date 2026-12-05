@@ -15,12 +15,12 @@
 Report the current score, which diagnostic rows failed, and the improvements needed to reach 10/10.
 
 ## Quick Diagnostic (7 بنود)
-| Question | If No | Action |
-|----------|-------|--------|
-| Can you explain why you chose this database over alternatives? | Choice was familiarity, not requirements | Evaluate data model fit, read/write ratio, consistency needs, scaling path |
-| Do you know your database's default isolation level? | Latent concurrency bugs | Check docs; test for write skew and phantom reads |
-| Is your replication strategy explicitly chosen? | Implicit consistency/durability assumptions | Document sync vs async, failover behavior, lag tolerance |
-| Can your system handle a hot partition key? | One popular entity can down the cluster | Add key-splitting or load shedding for hot keys |
-| Do you separate system of record from derived data? | Every change requires migrating everything | Introduce CDC or event sourcing to decouple |
-| Are timeouts and retries tuned, not defaulted? | Cascading failures or needless delays | Measure p99; set timeouts above p99, below cascade threshold |
-| Have you tested failover in production conditions? | Recovery plan is theoretical | Run chaos experiments: kill leaders, partition networks, fill disks |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | هل تستطيع شرح لماذا اخترت قاعدة البيانات هذه دون غيرها؟ | Can you explain why you chose this database over alternatives? | Choice was familiarity, not requirements | Evaluate data model fit, read/write ratio, consistency needs, scaling path |
+| 2 | هل تعرف مستوى العزل الافتراضي لقاعدة بياناتك؟ | Do you know your database's default isolation level? | Latent concurrency bugs | Check docs; test for write skew and phantom reads |
+| 3 | هل استراتيجية النسخ المتماثل مختارة صراحة؟ | Is your replication strategy explicitly chosen? | Implicit consistency/durability assumptions | Document sync vs async, failover behavior, lag tolerance |
+| 4 | هل يتحمل نظامك مفتاح تقسيم ساخنًا؟ | Can your system handle a hot partition key? | One popular entity can down the cluster | Add key-splitting or load shedding for hot keys |
+| 5 | هل تفصل مصدر الحقيقة عن البيانات المشتقة؟ | Do you separate system of record from derived data? | Every change requires migrating everything | Introduce CDC or event sourcing to decouple |
+| 6 | هل المهلات وإعادة المحاولة مضبوطة لا متروكة على الافتراضي؟ | Are timeouts and retries tuned, not defaulted? | Cascading failures or needless delays | Measure p99; set timeouts above p99, below cascade threshold |
+| 7 | هل اختبرت التحويل عند العطل في ظروف الإنتاج؟ | Have you tested failover in production conditions? | Recovery plan is theoretical | Run chaos experiments: kill leaders, partition networks, fill disks |

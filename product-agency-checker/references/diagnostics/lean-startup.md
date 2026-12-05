@@ -17,10 +17,10 @@ State the current score and the lowest-scoring diagnostic row to fix next.
 ## Quick Diagnostic (5 بنود)
 Audit any product development plan:
 
-| Question | If No | Action |
-|----------|-------|--------|
-| What's the riskiest assumption? | Building on shaky ground | Map leap-of-faith assumptions |
-| How will you test it? | You're guessing | Design MVP to test the assumption |
-| What metric will validate/invalidate? | You won't learn | Define actionable metrics |
-| Can you test with less than this? | Over-building | Shrink the MVP further |
-| What will you do if the experiment fails? | No pivot criteria | Define pivot triggers upfront |
+| # | البند | Question | If No | Action |
+|---|---|----------|-------|--------|
+| 1 | ما الافتراض الأخطر؟ | What's the riskiest assumption? | Building on shaky ground | Map leap-of-faith assumptions |
+| 2 | كيف ستختبره؟ | How will you test it? | You're guessing | Design MVP to test the assumption |
+| 3 | أي مقياس سيثبته أو ينفيه؟ | What metric will validate/invalidate? | You won't learn | Define actionable metrics |
+| 4 | هل يمكنك اختباره بأقل من هذا؟ | Can you test with less than this? | Over-building | Shrink the MVP further |
+| 5 | ماذا ستفعل إن فشلت التجربة؟ | What will you do if the experiment fails? | No pivot criteria | Define pivot triggers upfront |
